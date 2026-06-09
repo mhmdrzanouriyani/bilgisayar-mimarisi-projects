@@ -1,0 +1,2 @@
+# Hamming simülatörü yalnızca tkinter kullanır (Python ile birlikte gelir).
+# Ek paket gerekmez.
